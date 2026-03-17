@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FREE CoC Base Pack 2026 ⚔️ TOP 50 Layouts TH14/TH15/TH16</title>
+<meta name="description" content="Get the TOP 50 best Clash of Clans base layouts for TH14, TH15 and TH16. War, Trophy and Farming bases with direct copy links. Free download 2026.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --gold: #F5C842;
+    --gold-dim: #C9961A;
+    --gold-glow: rgba(245,200,66,0.35);
+    --orange: #E8703A;
+    --bg: #080A0E;
+    --bg2: #0F1218;
+    --bg3: #161C26;
+    --card: #111620;
+    --border: rgba(245,200,66,0.18);
+    --text: #F0EDE8;
+    --muted: #7A8499;
+    --red: #E84040;
+    --teal: #3ABFCF;
+    --green: #3DD68C;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  /* ── Animated background particles ── */
+  .bg-particles {
+    position: fixed; inset: 0; z-index: 0;
+    pointer-events: none; overflow: hidden;
+  }
+  .bg-particles::before {
+    content: '';
+    position: absolute; inset: 0;
+    background:
+      radial-gradient(ellipse 80% 50% at 50% -10%, rgba(245,200,66,0.12) 0%, transparent 70%),
+      radial-gradient(ellipse 40% 30% at 80% 80%, rgba(232,112,58,0.07) 0%, transparent 60%);
+  }
+  .particle {
+    position: absolute;
+    width: 2px; height: 2px;
+    background: var(--gold);
+    border-radius: 50%;
+    opacity: 0;
+    animation: float-up linear infinite;
+  }
+
+  @keyframes float-up {
+    0%   { transform: translateY(100vh) scale(0); opacity: 0; }
+    10%  { opacity: 0.6; }
+    90%  { opacity: 0.3; }
+    100% { transform: translateY(-20px) scale(1.5); opacity: 0; }
+  }
+
+  /* ── Top ribbon ── */
+  .ribbon {
+    position: relative; z-index: 10;
+    background: linear-gradient(90deg, var(--gold-dim), var(--gold), var(--gold-dim));
+    color: var(--bg);
+    text-align: center;
+    padding: 8px 16px;
+    font-family: 'Rajdhani', sans-serif;
+    font-weight: 700;
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    animation: pulse-ribbon 3s ease-in-out infinite;
+  }
+  @keyframes pulse-ribbon {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.85; }
+  }
+
+  /* ── Main wrapper ── */
+  .wrapper {
+    position: relative; z-index: 5;
+    max-width: 540px;
+    margin: 0 auto;
+    padding: 0 20px 60px;
+  }
+
+  /* ── Hero ── */
+  .hero {
+    text-align: center;
+    padding: 44px 0 32px;
+    animation: fade-in-up 0.7s ease both;
+  }
+
+  .hero-icon {
+    font-size: 56px;
+    display: block;
+    margin-bottom: 12px;
+    animation: swing 4s ease-in-out infinite;
+    filter: drop-shadow(0 0 20px var(--gold-glow));
+  }
+  @keyframes swing {
+    0%, 100% { transform: rotate(-5deg); }
+    50% { transform: rotate(5deg); }
+  }
+
+  .badge-free {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: rgba(61,214,140,0.12);
+    border: 1px solid rgba(61,214,140,0.4);
+    color: var(--green);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    padding: 5px 14px;
+    border-radius: 20px;
+    margin-bottom: 18px;
+    animation: fade-in-up 0.7s 0.1s ease both;
+  }
+  .badge-free::before { content: '●'; font-size: 8px; animation: blink 1.5s ease infinite; }
+  @keyframes blink { 0%,100%{opacity:1;} 50%{opacity:0;} }
+
+  h1 {
+    font-family: 'Cinzel', serif;
+    font-size: clamp(26px, 7vw, 38px);
+    font-weight: 900;
+    line-height: 1.15;
+    color: var(--gold);
+    text-shadow: 0 0 40px var(--gold-glow), 0 2px 0 rgba(0,0,0,0.8);
+    margin-bottom: 10px;
+    animation: fade-in-up 0.7s 0.15s ease both;
+  }
+
+  .subtitle {
+    font-size: 16px;
+    color: var(--muted);
+    font-weight: 500;
+    margin-bottom: 28px;
+    animation: fade-in-up 0.7s 0.2s ease both;
+  }
+  .subtitle span { color: var(--text); font-weight: 600; }
+
+  /* ── Stats strip ── */
+  .stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin-bottom: 28px;
+    animation: fade-in-up 0.7s 0.25s ease both;
+  }
+  .stat {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 14px 8px;
+    text-align: center;
+  }
+  .stat-val {
+    font-family: 'Cinzel', serif;
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--gold);
+    display: block;
+    line-height: 1;
+    margin-bottom: 4px;
+  }
+  .stat-lbl {
+    font-size: 11px;
+    color: var(--muted);
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    font-weight: 600;
+  }
+
+  /* ── What's inside ── */
+  .inside-title {
+    font-family: 'Cinzel', serif;
+    font-size: 13px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--muted);
+    text-align: center;
+    margin-bottom: 12px;
+    animation: fade-in-up 0.7s 0.3s ease both;
+  }
+
+  .features {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 32px;
+    animation: fade-in-up 0.7s 0.35s ease both;
+  }
+  .feature {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 12px 16px;
+    transition: border-color 0.2s, transform 0.2s;
+  }
+  .feature:hover {
+    border-color: rgba(245,200,66,0.45);
+    transform: translateX(4px);
+  }
+  .feat-icon {
+    font-size: 22px;
+    flex-shrink: 0;
+    width: 36px;
+    text-align: center;
+  }
+  .feat-body { flex: 1; }
+  .feat-title {
+    font-weight: 700;
+    font-size: 15px;
+    color: var(--text);
+    display: block;
+    line-height: 1.2;
+  }
+  .feat-sub {
+    font-size: 12px;
+    color: var(--muted);
+    margin-top: 2px;
+  }
+  .feat-badge {
+    font-size: 10px;
+    font-weight: 700;
+    padding: 3px 8px;
+    border-radius: 8px;
+    flex-shrink: 0;
+    letter-spacing: 0.04em;
+  }
+  .badge-war  { background: rgba(232,64,64,0.15); color: var(--red); border: 1px solid rgba(232,64,64,0.3); }
+  .badge-trop { background: rgba(155,109,255,0.15); color: #9B6DFF; border: 1px solid rgba(155,109,255,0.3); }
+  .badge-farm { background: rgba(61,214,140,0.12); color: var(--green); border: 1px solid rgba(61,214,140,0.3); }
+  .badge-tips { background: rgba(245,200,66,0.12); color: var(--gold); border: 1px solid rgba(245,200,66,0.3); }
+
+  /* ── CTA Button ── */
+  .cta-wrap {
+    position: relative;
+    margin-bottom: 16px;
+    animation: fade-in-up 0.7s 0.45s ease both;
+  }
+  .cta-glow {
+    position: absolute;
+    inset: -8px;
+    background: radial-gradient(ellipse, var(--gold-glow) 0%, transparent 70%);
+    border-radius: 20px;
+    pointer-events: none;
+    animation: glow-pulse 2.5s ease-in-out infinite;
+  }
+  @keyframes glow-pulse {
+    0%,100% { opacity: 0.6; transform: scale(1); }
+    50% { opacity: 1; transform: scale(1.04); }
+  }
+
+  .cta-btn {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    padding: 20px 24px;
+    background: linear-gradient(135deg, #F5C842 0%, #E8A020 50%, #C9761A 100%);
+    color: #0A0700;
+    font-family: 'Cinzel', serif;
+    font-size: clamp(15px, 4vw, 18px);
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    border: none;
+    border-radius: 14px;
+    cursor: pointer;
+    text-decoration: none;
+    text-transform: uppercase;
+    box-shadow: 0 8px 32px rgba(245,200,66,0.4), 0 2px 0 rgba(255,255,255,0.15) inset;
+    transition: transform 0.15s, box-shadow 0.15s;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .cta-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 40px rgba(245,200,66,0.55), 0 2px 0 rgba(255,255,255,0.15) inset;
+  }
+  .cta-btn:active { transform: translateY(1px); box-shadow: 0 4px 16px rgba(245,200,66,0.3); }
+
+  .cta-arrow {
+    font-size: 20px;
+    animation: bounce-x 1.5s ease-in-out infinite;
+  }
+  @keyframes bounce-x {
+    0%,100% { transform: translateX(0); }
+    50% { transform: translateX(5px); }
+  }
+
+  /* ── Unlock note ── */
+  .unlock-note {
+    text-align: center;
+    font-size: 12px;
+    color: var(--muted);
+    animation: fade-in-up 0.7s 0.5s ease both;
+  }
+  .unlock-note strong { color: var(--green); }
+
+  /* ── Social proof ── */
+  .proof {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    margin: 20px 0;
+    animation: fade-in-up 0.7s 0.55s ease both;
+  }
+  .proof-avatars { display: flex; }
+  .proof-avatar {
+    width: 26px; height: 26px;
+    border-radius: 50%;
+    border: 2px solid var(--bg2);
+    margin-left: -8px;
+    font-size: 12px;
+    display: flex; align-items: center; justify-content: center;
+    background: var(--card);
+  }
+  .proof-avatar:first-child { margin-left: 0; }
+  .proof-text { font-size: 12px; color: var(--muted); }
+  .proof-text strong { color: var(--gold); }
+
+  /* ── TH level grid ── */
+  .th-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    margin-bottom: 28px;
+    animation: fade-in-up 0.7s 0.4s ease both;
+  }
+  .th-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 14px 10px;
+    text-align: center;
+    cursor: pointer;
+    transition: border-color 0.2s, transform 0.2s;
+  }
+  .th-card:hover { border-color: rgba(245,200,66,0.5); transform: translateY(-2px); }
+  .th-num {
+    font-family: 'Cinzel', serif;
+    font-size: 20px;
+    font-weight: 700;
+    display: block;
+    margin-bottom: 2px;
+  }
+  .th-lbl { font-size: 10px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; }
+  .th-count { font-size: 11px; margin-top: 4px; font-weight: 600; }
+
+  /* ── Divider ── */
+  .divider {
+    display: flex; align-items: center; gap: 12px;
+    margin: 24px 0;
+    color: var(--muted);
+    font-size: 11px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+  .divider::before, .divider::after {
+    content: ''; flex: 1;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--border), transparent);
+  }
+
+  /* ── How it works ── */
+  .steps {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    margin-bottom: 28px;
+    animation: fade-in-up 0.7s 0.6s ease both;
+  }
+  .step {
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+    padding: 14px 0;
+    border-bottom: 1px solid var(--border);
+  }
+  .step:last-child { border-bottom: none; }
+  .step-num {
+    width: 32px; height: 32px;
+    border-radius: 50%;
+    border: 2px solid var(--gold);
+    color: var(--gold);
+    font-family: 'Cinzel', serif;
+    font-weight: 700;
+    font-size: 14px;
+    display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0;
+  }
+  .step-text strong { display: block; font-weight: 700; font-size: 14px; color: var(--text); }
+  .step-text span { font-size: 12px; color: var(--muted); }
+
+  /* ── Bottom CTA ── */
+  .bottom-cta {
+    background: linear-gradient(135deg, rgba(245,200,66,0.08), rgba(232,112,58,0.05));
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 24px 20px;
+    text-align: center;
+    animation: fade-in-up 0.7s 0.65s ease both;
+  }
+  .bottom-cta h3 {
+    font-family: 'Cinzel', serif;
+    font-size: 18px;
+    color: var(--gold);
+    margin-bottom: 8px;
+  }
+  .bottom-cta p { font-size: 13px; color: var(--muted); margin-bottom: 16px; }
+
+  /* ── Footer ── */
+  footer {
+    text-align: center;
+    padding: 24px 20px;
+    font-size: 11px;
+    color: var(--muted);
+    position: relative; z-index: 5;
+  }
+
+  /* ── Animations ── */
+  @keyframes fade-in-up {
+    from { opacity: 0; transform: translateY(20px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+
+  /* ── Mobile tweaks ── */
+  @media (max-width: 400px) {
+    h1 { font-size: 24px; }
+    .cta-btn { font-size: 14px; padding: 18px 16px; }
+    .stats { gap: 6px; }
+    .stat-val { font-size: 18px; }
+  }
+
+  /* ── Countdown urgency ── */
+  .urgency {
+    background: rgba(232,64,64,0.08);
+    border: 1px solid rgba(232,64,64,0.25);
+    border-radius: 10px;
+    padding: 10px 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-bottom: 16px;
+    font-size: 13px;
+    color: #FF6B6B;
+    font-weight: 600;
+    animation: fade-in-up 0.7s 0.42s ease both;
+  }
+  .urgency-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--red); animation: blink 1s ease infinite; flex-shrink: 0; }
+</style>
+</head>
+<body>
+
+<!-- Animated background -->
+<div class="bg-particles" id="particles"></div>
+
+<!-- Top ribbon -->
+<div class="ribbon">🏆 Updated March 2026 — TH14 · TH15 · TH16 Meta Bases</div>
+
+<!-- Main content -->
+<div class="wrapper">
+
+  <!-- Hero -->
+  <div class="hero">
+    <span class="hero-icon">⚔️</span>
+    <div class="badge-free">Free Download · No Account Needed</div>
+    <h1>TOP 50 CoC Base Layouts 2026</h1>
+    <p class="subtitle">
+      War, Trophy &amp; Farming bases for<br>
+      <span>TH14 · TH15 · TH16</span> with direct copy links
+    </p>
+  </div>
+
+  <!-- Stats -->
+  <div class="stats">
+    <div class="stat">
+      <span class="stat-val">50</span>
+      <span class="stat-lbl">Base Links</span>
+    </div>
+    <div class="stat">
+      <span class="stat-val">3</span>
+      <span class="stat-lbl">TH Levels</span>
+    </div>
+    <div class="stat">
+      <span class="stat-val">Free</span>
+      <span class="stat-lbl">Always</span>
+    </div>
+  </div>
+
+  <!-- TH Level grid -->
+  <div class="th-grid">
+    <div class="th-card">
+      <span class="th-num" style="color:#E84040">TH14</span>
+      <span class="th-lbl">Town Hall</span>
+      <div class="th-count" style="color:#E84040">15 bases</div>
+    </div>
+    <div class="th-card">
+      <span class="th-num" style="color:#F5C842">TH15</span>
+      <span class="th-lbl">Town Hall</span>
+      <div class="th-count" style="color:#F5C842">15 bases</div>
+    </div>
+    <div class="th-card">
+      <span class="th-num" style="color:#3ABFCF">TH16</span>
+      <span class="th-lbl">Town Hall</span>
+      <div class="th-count" style="color:#3ABFCF">15 bases</div>
+    </div>
+  </div>
+
+  <!-- What's inside -->
+  <div class="inside-title">What's inside the pack</div>
+  <div class="features">
+    <div class="feature">
+      <div class="feat-icon">🛡️</div>
+      <div class="feat-body">
+        <span class="feat-title">Anti-3 Star War Bases</span>
+        <div class="feat-sub">Pro-built — tested in CWL &amp; Clan Wars</div>
+      </div>
+      <span class="feat-badge badge-war">WAR</span>
+    </div>
+    <div class="feature">
+      <div class="feat-icon">🏆</div>
+      <div class="feat-body">
+        <span class="feat-title">Legend League Trophy Bases</span>
+        <div class="feat-sub">Hold trophies overnight — tight compartments</div>
+      </div>
+      <span class="feat-badge badge-trop">TROPHY</span>
+    </div>
+    <div class="feature">
+      <div class="feat-icon">💰</div>
+      <div class="feat-body">
+        <span class="feat-title">Farming &amp; Hybrid Bases</span>
+        <div class="feat-sub">Protect Dark Elixir &amp; loot from sneaky attacks</div>
+      </div>
+      <span class="feat-badge badge-farm">FARM</span>
+    </div>
+    <div class="feature">
+      <div class="feat-icon">⚡</div>
+      <div class="feat-body">
+        <span class="feat-title">10 Pro Tips for 2026 Meta</span>
+        <div class="feat-sub">Stop getting 3-starred — apply in 5 minutes</div>
+      </div>
+      <span class="feat-badge badge-tips">TIPS</span>
+    </div>
+  </div>
+
+  <!-- Urgency -->
+  <div class="urgency">
+    <div class="urgency-dot"></div>
+    Limited free access — updated for March 2026 patch
+  </div>
+
+  <!-- Main CTA -->
+  <div class="cta-wrap">
+    <div class="cta-glow"></div>
+    <a class="cta-btn" href="https://unlock-content.net/?b6a5de6">
+      🔓 UNLOCK FREE BASE PACK
+      <span class="cta-arrow">→</span>
+    </a>
+  </div>
+
+  <!-- Unlock note -->
+  <p class="unlock-note">
+    <strong>✓ Instant access</strong> · Complete 1 quick offer · Takes 30 seconds
+  </p>
+
+  <!-- Social proof -->
+  <div class="proof">
+    <div class="proof-avatars">
+      <div class="proof-avatar">🧑</div>
+      <div class="proof-avatar">👩</div>
+      <div class="proof-avatar">🧔</div>
+      <div class="proof-avatar">👦</div>
+    </div>
+    <span class="proof-text"><strong>2,400+ clashers</strong> already downloaded this pack</span>
+  </div>
+
+  <div class="divider">How to copy a base</div>
+
+  <!-- Steps -->
+  <div class="steps">
+    <div class="step">
+      <div class="step-num">1</div>
+      <div class="step-text">
+        <strong>Click "Unlock Free Base Pack"</strong>
+        <span>Complete one quick offer — takes 30 seconds</span>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">2</div>
+      <div class="step-text">
+        <strong>Open your free PDF guide</strong>
+        <span>50 base links organized by TH level and type</span>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">3</div>
+      <div class="step-text">
+        <strong>Tap any link on your phone</strong>
+        <span>Clash of Clans opens automatically — hit "Copy Layout"</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bottom CTA -->
+  <div class="bottom-cta">
+    <h3>Ready to stop getting 3-starred? ⚔️</h3>
+    <p>All bases are anti-meta for 2026. War, CWL, Legend League and farming — one pack covers everything.</p>
+    <a class="cta-btn" href="https://unlock-content.net/?b6a5de6" style="font-size:15px;padding:16px 20px;">
+      🏆 GET MY FREE BASE PACK
+      <span class="cta-arrow">→</span>
+    </a>
+  </div>
+
+</div>
+
+<!-- Footer -->
+<footer>
+  <p>Free guide — not affiliated with Supercell or Clash of Clans.</p>
+  <p style="margin-top:4px">Bases sourced from blueprintcoc.com · cocbases.com · basemelon.com</p>
+</footer>
+
+<script>
+  // Generate floating particles
+  const container = document.getElementById('particles');
+  for (let i = 0; i < 25; i++) {
+    const p = document.createElement('div');
+    p.className = 'particle';
+    p.style.cssText = `
+      left: ${Math.random() * 100}%;
+      width: ${Math.random() * 3 + 1}px;
+      height: ${Math.random() * 3 + 1}px;
+      animation-duration: ${Math.random() * 12 + 8}s;
+      animation-delay: ${Math.random() * 10}s;
+      opacity: ${Math.random() * 0.5 + 0.1};
+    `;
+    container.appendChild(p);
+  }
+
+  // Animated counter for "2400+ clashers"
+  function animateCount(el, target, suffix) {
+    let current = 0;
+    const step = Math.ceil(target / 60);
+    const timer = setInterval(() => {
+      current = Math.min(current + step, target);
+      el.textContent = current.toLocaleString() + suffix;
+      if (current >= target) clearInterval(timer);
+    }, 30);
+  }
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        const el = e.target.querySelector('strong');
+        if (el && el.textContent.includes('2,400')) {
+          animateCount(el, 2400, '+ clashers');
+        }
+        observer.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.5 });
+
+  document.querySelectorAll('.proof').forEach(el => observer.observe(el));
+</script>
+</body>
+</html>
